@@ -50,8 +50,8 @@
           lineage:xmlRes="@xml/contributors_cloud" />
 
     <part android:key="livedisplay"
-          android:title="@*lineageos.platform:string/live_display_title"
-          android:summary="@string/live_display_summary"
+          android:title="@string/arkui_live_display_title"
+          android:summary="@string/arkui_live_display_summary"
           android:fragment="org.lineageos.lineageparts.livedisplay.LiveDisplaySettings"
           lineage:xmlRes="@xml/livedisplay" />
 

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 The ArkUI Project; SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="arkui_live_display_title">屏幕调校</string>
+    <string name="arkui_live_display_summary">阅读模式、颜色校准等</string>
+</resources>
